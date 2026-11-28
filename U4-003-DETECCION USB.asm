@@ -1,9 +1,9 @@
-Institución: Instituto Tecnológico de Culiacán
-Carrera: Ingeniería en Sistemas Computacionales
-Materia: Lenguajes de Interfaz
-Alumno: Camacho Oviedo Fabian Alexis
-Docente: Dr. José Luis Medina Jiménez
-Unidad: 4
+;Institución: Instituto Tecnológico de Culiacán
+;Carrera: Ingeniería en Sistemas Computacionales
+;Materia: Lenguajes de Interfaz
+;Alumno: Camacho Oviedo Fabian Alexis
+;Docente: Dr. José Luis Medina Jiménez
+;Unidad: 4
 
 INCLUDE Irvine32.inc
 
